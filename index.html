@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arjun Dev Mishra, Forward Deployed Engineer</title>
+<meta name="claude:search" content="A personal portfolio website for a forward deployed engineer. Visitors read about the engineer's approach, see diagrams of the AI systems built (voice agent, RAG assistant, visibility tracker), and browse full work experience, projects, skills and education. It has an aluminium-grey instrument look with an orange pointer and a career timeline drawn as a measuring scale. Also called a developer portfolio, personal site or online resume.">
+<meta name="description" content="Arjun Dev Mishra is a Forward Deployed Engineer at Hive who builds production AI systems: voice AI agents, RAG assistants and LLM automations, backed by full-stack experience at CarWale.">
+<meta property="og:title" content="Arjun Dev Mishra, Forward Deployed Engineer">
+<meta property="og:description" content="Voice AI agents, RAG, LLM automations and scalable full-stack systems.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#fff,#1c1d20);--ink:light-dark(#1b1c1f,#ecedef);--mute:light-dark(#5d6168,#9a9ea6);--line:light-dark(#c9cbcf,#2e3035);--acc:light-dark(#e64600,#ff6a26);--accsoft:light-dark(#ffe6da,#3a2015)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-weight:500;line-height:1.08;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4.4vw,46px)}
+b,strong{font-weight:600}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.scroll{overflow-x:auto}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:24px;height:60px}
+.top .me{font-weight:600;text-decoration:none;flex:none}
+.top nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.top nav a{flex:none;text-decoration:none;color:var(--mute);padding:10px 12px;border-radius:8px;font-size:15px}
+.top nav a:hover,.top nav a.on{color:var(--ink);background:var(--panel)}
+@media(max-width:640px){.top .me{display:none}.top nav{margin-left:-12px}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="me" href="#home">Arjun Dev Mishra</a>
+    <nav aria-label="Sections">
+      <a href="#about">Approach</a>
+      <a href="#systems">Systems</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{padding:clamp(40px,8vw,96px) 0 clamp(36px,6vw,64px)}
+.hero h1{font-size:clamp(44px,8vw,96px);letter-spacing:-.04em;line-height:1}
+.role{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:22px 0 0;font-size:clamp(18px,2.2vw,22px)}
+.live{display:inline-flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 10px;font-size:15px}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px var(--accsoft)}
+.lede{max-width:62ch;color:var(--mute);font-size:clamp(17px,1.8vw,19px);margin:18px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:10px;text-decoration:none;font-weight:500;border:1px solid var(--ink);background:none;color:var(--ink);font:inherit;font-weight:500;cursor:pointer}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--acc)}
+.btn.pri:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+</style>
+<section id="home" class="hero">
+  <div class="wrap">
+    <h1>Arjun Dev Mishra</h1>
+    <p class="role"><span>Forward Deployed Engineer</span><span class="live"><i></i>Building AI systems at Hive</span></p>
+    <p class="lede">I take real problems from the people who have them and ship the system that solves them: voice AI agents that take bookings, RAG assistants that know when to hand off to a human, and automations that run every week without anyone pressing a button. Before Hive, I spent over two years building high-traffic services and features for CarWale and BikeWale.</p>
+    <div class="cta">
+      <a class="btn pri" href="#experience">See my work</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.gauge{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 0 22px}
+.gauge .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;align-items:baseline;margin-bottom:18px}
+.gauge .head h2{font-size:20px;letter-spacing:-.01em}
+.gauge .head p{margin:0;color:var(--mute);font-size:14px}
+.gauge .scroll{padding:34px 8px 4px 16px}
+.scale{position:relative;min-width:720px;height:280px}
+.ticks{position:absolute;inset:0 0 auto 0;height:100%}
+.tk{position:absolute;top:0;bottom:22px;border-left:1px solid var(--line)}
+.tk span{position:absolute;bottom:-24px;left:0;transform:translateX(-50%);background:var(--panel);padding:0 4px;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.mn{position:absolute;bottom:22px;height:8px;border-left:1px solid var(--line)}
+.lane{position:absolute;left:0;right:0;height:44px}
+.lane>em{position:absolute;left:0;top:-24px;font-style:normal;font-size:13px;color:var(--mute);background:var(--panel);padding-right:8px}
+.seg{position:absolute;top:0;height:14px;border-radius:3px;background:var(--ink);text-decoration:none}
+.seg.soft{background:var(--mute)}
+.seg.now{background:var(--acc)}
+.seg:hover{background:var(--acc)}
+.seg span{position:absolute;top:19px;left:0;white-space:nowrap;font-size:13px;color:var(--ink);line-height:1.3;background:var(--panel);padding-right:6px}
+.seg span small{display:block;color:var(--mute);font-size:13px}
+.seg.r span{left:auto;right:0;text-align:right}
+.ptr{position:absolute;top:-8px;bottom:22px;width:2px;background:var(--acc)}
+.ptr::before{content:"";position:absolute;top:-2px;left:-5px;border:6px solid transparent;border-top:8px solid var(--acc)}
+.ptr b{position:absolute;top:-30px;right:-6px;white-space:nowrap;font-size:13px;color:var(--acc);font-weight:600}
+</style>
+<section class="gauge" aria-labelledby="tl">
+  <div class="wrap">
+    <div class="head"><h2 id="tl">Career, measured</h2><p>Select a bar to jump to that role</p></div>
+    <div class="scroll">
+      <div class="scale" id="scale">
+        <div class="ticks" id="ticks"></div>
+        <div class="lane" style="top:30px"><em>Study</em>
+          <a class="seg soft" href="#education" style="left:3.33%;width:54.44%"><span>B.E. Computer Science, IPS Academy<small>Apr 2020 to May 2024</small></span></a>
+        </div>
+        <div class="lane" style="top:112px"><em>Writing and teaching</em>
+          <a class="seg soft" href="#extras" style="left:24.44%;width:4.44%"><span>Ask Filo<small>2021 to 2022</small></span></a>
+          <a class="seg soft" href="#extras" style="left:33.33%;width:2.22%"><span>GeeksforGeeks<small>2022</small></span></a>
+        </div>
+        <div class="lane" style="top:194px"><em>Engineering</em>
+          <a class="seg" href="#carwale" style="left:60%;width:22.22%"><span>Associate Software Developer, CarWale<small>Jul 2024 to Mar 2026</small></span></a>
+          <a class="seg" href="#carwale" style="left:83.33%;width:7.78%"><span>SDE-1<small>Apr to Nov 2026</small></span></a>
+          <a class="seg now r" href="#hive" style="left:91.11%;width:2.1%" aria-label="Forward Deployed Engineer, Hive, Nov 2026 to now"></a>
+        </div>
+        <div class="ptr" style="left:93.2%"><b>Now: FDE at Hive</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{padding:clamp(56px,8vw,104px) 0}
+.sec>.wrap>p.sub{color:var(--mute);max-width:64ch;margin:14px 0 0;font-size:18px}
+.princ{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:44px}
+.princ h3{font-size:22px;margin-bottom:10px}
+.princ p{margin:0;color:var(--mute)}
+.princ div{border-top:2px solid var(--ink);padding-top:18px}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:56px}
+.figs div{background:var(--panel);padding:24px 22px}
+.figs b{display:block;font-size:clamp(34px,4.6vw,52px);font-weight:500;letter-spacing:-.03em;line-height:1;color:var(--acc);font-variant-numeric:tabular-nums}
+.figs span{display:block;margin-top:10px;font-size:15px;color:var(--mute);line-height:1.4}
+@media(max-width:860px){.princ{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="about" class="sec">
+  <div class="wrap">
+    <h2>How I work as a Forward Deployed Engineer</h2>
+    <p class="sub">A forward deployed engineer sits between the product and the people using it. I scope the problem with the founder and the customer, build the whole thing end to end, and keep it running once it's live.</p>
+    <div class="princ">
+      <div><h3>Get one path working first</h3><p>The voice booking agent started on a single test account with two services and four add-ons. Once it booked inspections end to end, I scaled it to real service catalogues. A small working system teaches more than a big plan.</p></div>
+      <div><h3>Build it to survive failure</h3><p>A fallback library that keeps pages up when the location service goes down. Integration tests across 300+ RPCs. An in-app AI agent hardened against prompt injection. Production systems need guardrails before they need features.</p></div>
+      <div><h3>Automate the repeated work</h3><p>Weekly content, competitor monitoring, AI visibility checks and backlinks across 100+ customer sites all run on schedules and open pull requests for review. People review the changes instead of doing the busywork.</p></div>
+    </div>
+    <div class="figs">
+      <div><b>300+</b><span>RPCs covered by integration tests across CarWale microservices</span></div>
+      <div><b>100+</b><span>customer websites updated by one AI-driven automation</span></div>
+      <div><b>40%</b><span>lower average API response time from DTO caching</span></div>
+      <div><b>65%</b><span>increase in engagement from the variant differentiator</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.alt{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sys{display:grid;gap:22px;margin-top:44px}
+.card{border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,30px);background:var(--bg)}
+.card h3{font-size:22px}
+.card>p{color:var(--mute);margin:8px 0 0;max-width:72ch}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:10px;margin-top:22px}
+.st{flex:1 1 150px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;position:relative}
+.st b{display:block;font-size:15px}
+.st small{display:block;color:var(--mute);font-size:14px;line-height:1.4;margin-top:2px}
+.st.k{border-color:var(--acc);box-shadow:inset 3px 0 0 var(--acc)}
+.ar{flex:0 0 auto;align-self:center;color:var(--mute);font-size:18px}
+.split{display:flex;flex-direction:column;gap:8px;flex:1 1 180px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+@media(max-width:700px){.ar{transform:rotate(90deg);margin:0 auto}.flow{flex-direction:column}.st,.split{flex:none}}
+</style>
+<section id="systems" class="sec alt">
+  <div class="wrap">
+    <h2>Systems I've built at Hive</h2>
+    <p class="sub">Hive makes software for home inspectors. These are three of the systems I designed and shipped there, shown as they actually run.</p>
+    <div class="sys">
+      <article class="card">
+        <h3>Voice AI booking agent</h3>
+        <p>Home inspectors miss calls while they're on a job. This agent answers the phone, walks the caller through services and add-ons, checks open slots and raises a booking request on the inspector's dashboard.</p>
+        <div class="flow" aria-label="Voice agent flow">
+          <div class="st"><b>Caller dials</b><small>Twilio phone number</small></div><span class="ar" aria-hidden="true">›</span>
+          <div class="st k"><b>Voice agent</b><small>ElevenLabs conversational AI with an LLM</small></div><span class="ar" aria-hidden="true">›</span>
+          <div class="st"><b>Hive backend</b><small>Endpoints for services and add-ons, availability and booking</small></div><span class="ar" aria-hidden="true">›</span>
+          <div class="st"><b>Inspector dashboard</b><small>Inspection request ready to confirm</small></div>
+        </div>
+        <div class="tags"><span>ElevenLabs</span><span>Twilio</span><span>REST APIs</span><span>LLM tool calling</span></div>
+      </article>
+      <article class="card">
+        <h3>RAG support assistant</h3>
+        <p>Answers user questions about Hive Inspect features from the product documentation, and separates the questions it can answer from the ones that need a person.</p>
+        <div class="flow" aria-label="RAG assistant flow">
+          <div class="st"><b>User question</b><small>About a Hive Inspect feature</small></div><span class="ar" aria-hidden="true">›</span>
+          <div class="st"><b>Retrieve</b><small>Relevant passages from product docs</small></div><span class="ar" aria-hidden="true">›</span>
+          <div class="st k"><b>Classify</b><small>Answerable from docs, or needs a human</small></div><span class="ar" aria-hidden="true">›</span>
+          <div class="split">
+            <div class="st"><b>Automated answer</b><small>Grounded in the retrieved docs</small></div>
+            <div class="st"><b>Flagged for a human</b><small>Routed to the team</small></div>
+          </div>
+        </div>
+        <div class="tags"><span>RAG</span><span>Embeddings</span><span>LLM APIs</span><span>Prompt engineering</span></div>
+      </article>
+      <article class="card">
+        <h3>AI visibility (GEO) tracker</h3>
+        <p>Measures whether and where Hive gets cited in ChatGPT answers for the prompts that matter, and where competitors show up instead.</p>
+        <div class="flow" aria-label="GEO tracker flow">
+          <div class="st"><b>Scheduled run</b><small>GitHub Actions, twice a month</small></div><span class="ar" aria-hidden="true">›</span>
+          <div class="st"><b>Prompt set</b><small>Target prompts run through ChatGPT via Bright Data</small></div><span class="ar" aria-hidden="true">›</span>
+          <div class="st"><b>Store</b><small>Citations and positions in Supabase</small></div><span class="ar" aria-hidden="true">›</span>
+          <div class="st k"><b>Dashboard</b><small>Next.js view by run, URL and prompt</small></div>
+        </div>
+        <div class="tags"><span>GitHub Actions</span><span>Bright Data</span><span>Supabase</span><span>Next.js</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.job{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding:40px 0;border-top:1px solid var(--line)}
+.job:first-of-type{margin-top:36px}
+.job aside h3{font-size:26px}
+.job aside .co{font-size:18px;margin-top:6px}
+.job aside .when{color:var(--mute);font-size:15px;margin-top:4px;font-variant-numeric:tabular-nums}
+.job aside .now{display:inline-block;margin-top:12px;font-size:13px;padding:3px 10px;border-radius:999px;background:var(--accsoft);color:var(--acc);font-weight:600}
+.job ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.job li{position:relative;padding-left:22px;max-width:74ch}
+.job li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:2px;background:var(--mute)}
+.job li strong{color:var(--acc)}
+.job li h4{display:inline;font-size:inherit;font-weight:600}
+.sub-role{grid-column:2;margin-top:8px}
+.sub-role h4.r{font-size:19px;font-weight:500;margin:0}
+.sub-role .when{color:var(--mute);font-size:15px;margin:2px 0 16px}
+.sub-role+.sub-role{margin-top:36px}
+@media(max-width:820px){.job{grid-template-columns:minmax(0,1fr)}.sub-role{grid-column:1}}
+</style>
+<section id="experience" class="sec">
+  <div class="wrap">
+    <h2>Experience</h2>
+
+    <div class="job" id="hive">
+      <aside>
+        <h3>Forward Deployed Engineer</h3>
+        <div class="co">Hive, remote</div>
+        <div class="when">Nov 2026 to present</div>
+        <span class="now">Current role</span>
+      </aside>
+      <ul>
+        <li><h4>Voice AI booking agent.</h4> Built a voice AI agent with <b>ElevenLabs</b> and <b>Twilio</b> that takes inspection bookings over the phone, backed by new backend endpoints for services and add-ons, slot availability and inspection request creation. Took it from spec and architecture review with the founder to a working end-to-end booking flow.</li>
+        <li><h4>RAG support assistant.</h4> Built a RAG-based assistant that answers user questions about Hive Inspect features from product documentation, and splits incoming questions into those it answers automatically and those flagged for a human.</li>
+        <li><h4>AI agent security.</h4> Hardened the in-app AI metrics chat agent against <b>prompt injection</b> and off-topic use, adding guardrails that keep its responses within intended scope.</li>
+        <li><h4>AI visibility (GEO) tracking.</h4> Built a pipeline that runs target prompts through ChatGPT on a twice-monthly <b>GitHub Actions</b> schedule, stores citation rankings in <b>Supabase</b> and shows per-URL and per-prompt competitor positioning in an internal <b>Next.js</b> dashboard.</li>
+        <li><h4>SEO and GEO automation.</h4> Automated competitor sitemap monitoring, AI-generated pages from content-gap analysis, industry-news blog publishing and Search Console reports comparing web and Gen AI impressions. Every change ships as a reviewed pull request with Slack notifications.</li>
+        <li><h4>Backlinks at scale.</h4> Automated blog backlink placement across <strong>100+</strong> customer websites using an AI coding agent, raising one pull request per repository under defined link-density rules.</li>
+        <li><h4>AI integrations.</h4> Shipped the MCP, API and webhook integration pages for hiveinspect.com.</li>
+      </ul>
+    </div>
+
+    <div class="job" id="carwale">
+      <aside>
+        <h3>CarWale</h3>
+        <div class="co">CarWale and BikeWale platforms</div>
+        <div class="when">Jul 2024 to Nov 2026</div>
+      </aside>
+      <div>
+        <div class="sub-role">
+          <h4 class="r">Software Developer Engineer 1 (Full stack)</h4>
+          <div class="when">Apr 2026 to Nov 2026</div>
+          <ul>
+            <li>Implemented the user login system for the <b>CarWale</b> and <b>BikeWale</b> platforms.</li>
+            <li>Developed and deployed multiple RPCs within microservices to retrieve model and version-specific colour data for BikeWale and CarWale.</li>
+            <li>Designed and implemented a variant differentiator feature on the BikeWale model page, resulting in a <strong>65%</strong> increase in user engagement metrics.</li>
+            <li>Designed and developed APIs to fetch price details based on user location, improving the accuracy of localized pricing.</li>
+            <li>Designed and implemented an interactive exhaust sound feature on BikeWale, letting users preview motorcycle audio through a responsive audio player component.</li>
+            <li>Optimized API performance by implementing DTO caching on model and make pages, reducing average response time by <strong>40%</strong> and server load by <strong>25%</strong>.</li>
+            <li>Built a reusable 360° view component for both BikeWale and CarWale, enabling immersive vehicle visualization that increased user engagement time by <strong>30%</strong>.</li>
+            <li>Built a UI component for model-level comparison on the BikeWale compare details page, letting users compare features across different variants of a bike.</li>
+            <li>Implemented a feature to hide, show and highlight spec and feature similarities and differences on the BikeWale compare details page.</li>
+          </ul>
+        </div>
+        <div class="sub-role">
+          <h4 class="r">Associate Software Developer</h4>
+          <div class="when">Jul 2024 to Mar 2026</div>
+          <ul>
+            <li>Developed a fallback library for the location microservice that fetches basic location details using location masking names, preventing page failures during service downtime.</li>
+            <li>Designed and implemented a user expectation slug feature on the BikeWale upcoming model page (frontend and backend), which increased user engagement by <strong>30%</strong>.</li>
+            <li>Implemented user review slugs for the BikeWale desktop model page, improving SEO and content accessibility.</li>
+            <li>Designed and executed integration tests for <strong>300+</strong> RPCs across multiple CarWale microservices, ensuring reliable functionality across the system.</li>
+            <li>Raised code coverage from <strong>55%</strong> to <strong>61%</strong> across the codebase, improving test reliability and overall code quality.</li>
+            <li>Refactored the CarWale monorepo, removing <strong>3,000+</strong> lines of unused code to improve maintainability and performance.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:36px;align-items:start}
+.proj h3{font-size:28px}
+.proj p{color:var(--mute);margin:10px 0 0}
+.proj ul{margin:0;padding-left:20px;display:grid;gap:10px}
+@media(max-width:820px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="projects" class="sec alt">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="proj">
+      <div>
+        <h3>SearchSeed</h3>
+        <p>An AI market intelligence platform that shows founders how their product shows up when people ask LLMs about their space.</p>
+        <div class="tags"><span>Node.js</span><span>OpenAI API</span><span>React</span><span>Tailwind</span></div>
+      </div>
+      <ul>
+        <li>Built a product that helps founders analyze their product's presence in the LLM space using AI-powered market intelligence.</li>
+        <li>Integrated the OpenAI API with the Google Autocomplete API to generate targeted prompts and extract competitive insights.</li>
+        <li>Developed a Node.js backend that processes and correlates data from multiple sources to create detailed market reports.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;margin-top:36px}
+.skills h3{font-size:18px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:15px}
+.chips.hot span{border-color:var(--acc)}
+@media(max-width:720px){.skills{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="skills" class="sec">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>AI and automation</h3><div class="chips hot"><span>LLM APIs (OpenAI, Claude)</span><span>RAG</span><span>AI agents</span><span>MCP</span><span>Prompt engineering</span><span>ElevenLabs</span><span>Twilio</span><span>Bright Data</span></div></div>
+      <div><h3>Languages</h3><div class="chips"><span>JavaScript</span><span>C#</span><span>C++</span><span>Python</span><span>Java</span><span>Dart</span><span>SQL</span></div></div>
+      <div><h3>Technologies and frameworks</h3><div class="chips"><span>React</span><span>Next.js</span><span>Redux</span><span>.NET Core</span><span>Node.js</span><span>Postgres</span><span>Supabase</span><span>Flutter</span><span>Tailwind</span></div></div>
+      <div><h3>Developer tools</h3><div class="chips"><span>GitHub Actions</span><span>Jenkins</span><span>Grafana</span><span>RabbitMQ</span><span>Git</span><span>Jira</span><span>Google Search Console</span></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.ent{border-top:2px solid var(--ink);padding-top:18px;margin-top:28px}
+.ent h3{font-size:20px}
+.ent .when{color:var(--mute);font-size:15px;margin-top:4px}
+.ent p,.ent ul{margin:10px 0 0;color:var(--mute)}
+.ent ul{padding-left:20px}
+.ent + .ent{margin-top:28px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec alt">
+  <div class="wrap two">
+    <div id="education">
+      <h2>Education</h2>
+      <div class="ent">
+        <h3>Bachelor of Engineering in Computer Science</h3>
+        <p style="color:var(--ink)">Institute of Engineering and Science, IPS Academy (RGPV), Indore</p>
+        <div class="when">Apr 2020 to May 2024, CGPA 8.30</div>
+        <ul>
+          <li>Competitive Programming lead, GDSC IPS Academy (2024)</li>
+          <li>Content lead, GDSC IPS Academy (2023)</li>
+        </ul>
+      </div>
+    </div>
+    <div id="extras">
+      <h2>Writing and teaching</h2>
+      <div class="ent">
+        <h3>Technical Content Writer, GeeksforGeeks</h3>
+        <div class="when">Jul 2022 to Sep 2022</div>
+        <p>Wrote articles on coordinate geometry concepts and their implementation in C++.</p>
+      </div>
+      <div class="ent">
+        <h3>Mathematics Expert, Ask Filo</h3>
+        <div class="when">Nov 2021 to Mar 2022</div>
+        <p>Taught and cleared doubts for more than 500 students on live video calls, and received a certificate of appreciation for high-quality sessions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--ink);color:var(--bg);padding:clamp(64px,9vw,112px) 0}
+.contact h2{font-size:clamp(34px,5.4vw,60px);max-width:16ch}
+.contact p{color:color-mix(in srgb,var(--bg) 70%,var(--ink));max-width:56ch;font-size:18px;margin:16px 0 0}
+.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px}
+.links a,.links button{display:flex;flex-direction:column;gap:4px;text-align:left;padding:18px 20px;border-radius:12px;border:1px solid color-mix(in srgb,var(--bg) 25%,var(--ink));background:none;color:inherit;text-decoration:none;font:inherit;cursor:pointer;min-height:44px}
+.links a:hover,.links button:hover{border-color:var(--acc)}
+.links small{font-size:14px;color:color-mix(in srgb,var(--bg) 62%,var(--ink))}
+.links span{font-size:17px;overflow-wrap:anywhere}
+.ok{color:var(--acc)!important}
+footer{background:var(--ink);color:color-mix(in srgb,var(--bg) 55%,var(--ink));font-size:14px;padding:0 0 32px}
+@media(max-width:820px){.links{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Have a problem that needs a working system?</h2>
+    <p>I'm happy to talk about forward deployed engineering, AI agents and production systems. Email is the fastest way to reach me.</p>
+    <div class="links">
+      <button type="button" id="mail"><small id="mailhint">Email, select to copy</small><span>arjundevmishra6@gmail.com</span></button>
+      <a href="https://www.linkedin.com/in/arjun-dev-mishra/" target="_blank" rel="noopener"><small>LinkedIn</small><span>linkedin.com/in/arjun-dev-mishra</span></a>
+      <a href="https://github.com/cw-arjun" target="_blank" rel="noopener"><small>GitHub</small><span>github.com/cw-arjun</span></a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">© 2026 Arjun Dev Mishra</div></footer>
+
+<script>
+{
+  const ticks = document.getElementById('ticks');
+  const total = 90;
+  let h = '';
+  for (let m = 0; m <= 84; m += 3) {
+    const left = (m / total * 100).toFixed(2);
+    h += m % 12 === 0
+      ? `<div class="tk" style="left:${left}%"><span${m ? '' : ' style="transform:none"'}>${2020 + m / 12}</span></div>`
+      : `<div class="mn" style="left:${left}%"></div>`;
+  }
+  ticks.innerHTML = h;
+  const sc = document.querySelector('.gauge .scroll');
+  if (sc) sc.scrollLeft = sc.scrollWidth;
+
+  const mail = document.getElementById('mail');
+  const hint = document.getElementById('mailhint');
+  mail.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText('arjundevmishra6@gmail.com');
+      hint.textContent = 'Copied to clipboard';
+      hint.classList.add('ok');
+    } catch (e) {
+      hint.textContent = 'Copy failed. Select the address above instead.';
+    }
+    setTimeout(() => { hint.textContent = 'Email, select to copy'; hint.classList.remove('ok'); }, 2400);
+  });
+
+  const links = [...document.querySelectorAll('.top nav a')];
+  const secs = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const spy = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      if (e.isIntersecting) {
+        links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+      }
+    }
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  secs.forEach(s => spy.observe(s));
+}
+</script>
+</body>
+</html>
